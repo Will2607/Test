@@ -1,25 +1,34 @@
-import logo from './logo.svg';
-import './App.css';
+import React, { useState, useEffect } from "react";
+import Slider from "./components/Slider/Slider";
 
-function App() {
+const App = () => {
+  const [currentSlide, setCurrentSlide] = useState(null);
+
+  // Función para manejar el cambio de diapositiva
+  const handleSlideChange = (slide) => {
+    setCurrentSlide(slide);
+  };
+
+  // Aplicar el fondo dinámicamente
+  useEffect(() => {
+    if (currentSlide) {
+      document.body.style.background = `
+        linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+        url("${currentSlide.img}") center/cover no-repeat fixed
+      `;
+    }
+  }, [currentSlide]);
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
+    <div className="app">
+      <header className="app-header">
+        <h1>Carrusel de Imágenes</h1>
       </header>
+      <main className="app-main">
+        <Slider onSlideChange={handleSlideChange} />
+      </main>
     </div>
   );
-}
+};
 
 export default App;
