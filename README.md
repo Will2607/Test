@@ -1,70 +1,131 @@
-# Getting Started with Create React App
+# 🏔️ Carrusel de Imágenes con Fondo Dinámico
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Una galería interactiva de paisajes montañosos construida con React, que combina diseño moderno con funcionalidad avanzada.
 
-## Available Scripts
+## ✨ Características
 
-In the project directory, you can run:
+- **🎨 Fondo Dinámico**: Se sincroniza automáticamente con la imagen activa del carrusel
+- **🎭 Efectos 3D**: Transiciones suaves con perspectiva y rotación
+- **📱 Completamente Responsivo**: Optimizado para todos los dispositivos
+- **♿ Accesible**: Navegación por teclado y soporte para lectores de pantalla
+- **⚡ Alto Rendimiento**: Lazy loading y optimizaciones de React
+- **🎯 Navegación Intuitiva**: Botones de navegación con efectos hover
 
-### `npm start`
+## 🛠️ Tecnologías Utilizadas
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- **React 18** - Framework principal
+- **CSS3** - Efectos 3D y animaciones
+- **Hooks Personalizados** - Lógica de navegación reutilizable
+- **Diseño Responsivo** - Media queries para todos los dispositivos
+- **Optimizaciones de Rendimiento** - useCallback y lazy loading
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🚀 Instalación y Uso
 
-### `npm test`
+1. **Clonar el repositorio**
+   ```bash
+   git clone [URL-DE-TU-REPOSITORIO]
+   cd carrusel-react
+   ```
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+2. **Instalar dependencias**
+   ```bash
+   npm install
+   ```
 
-### `npm run build`
+3. **Ejecutar en modo desarrollo**
+   ```bash
+   npm start
+   ```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+4. **Abrir en el navegador**
+   ```
+   http://localhost:3000
+   ```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 📁 Estructura del Proyecto
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```
+src/
+├── components/
+│   └── Slider/
+│       ├── Slider.js      # Componente principal del carrusel
+│       └── Slider.css     # Estilos con efectos 3D y responsive
+├── App.js                 # Componente principal con manejo de fondo dinámico
+├── index.js              # Punto de entrada de la aplicación
+└── index.css             # Estilos globales y responsive
+```
 
-### `npm run eject`
+## 🎯 Funcionalidades Principales
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### Carrusel Interactivo
+- Navegación con botones anterior/siguiente
+- Efectos de perspectiva 3D
+- Transiciones suaves entre imágenes
+- Indicadores visuales de posición
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### Fondo Dinámico
+- Cambio automático según imagen activa
+- Transiciones suaves entre fondos
+- Overlay oscuro para mejor legibilidad
+- Optimización para dispositivos móviles
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### Diseño Responsivo
+- Breakpoints para tablets y móviles
+- Optimización para orientación landscape
+- Botones táctiles optimizados
+- Soporte para pantallas de alta resolución
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 🔧 Personalización
 
-## Learn More
+### Añadir Nuevas Imágenes
+Edita el array `SLIDES_DATA` en `src/components/Slider/Slider.js`:
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+```javascript
+const SLIDES_DATA = [
+  {
+    id: 1,
+    title: "Tu Título",
+    subtitle: "Tu Subtítulo", 
+    description: "Tu descripción",
+    img: "URL-de-tu-imagen",
+    alt: "Descripción para accesibilidad"
+  },
+  // ... más imágenes
+];
+```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### Modificar Estilos
+Los estilos principales están en `src/components/Slider/Slider.css`:
+- Colores y efectos 3D
+- Tamaños y espaciados
+- Animaciones y transiciones
+- Media queries responsivas
 
-### Code Splitting
+## 📱 Compatibilidad
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+- ✅ Chrome, Firefox, Safari, Edge
+- ✅ iOS Safari, Chrome Mobile
+- ✅ Tablets y dispositivos táctiles
+- ✅ Pantallas de alta resolución (Retina, 4K)
 
-### Analyzing the Bundle Size
+## 🤝 Contribuciones
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+Las contribuciones son bienvenidas! Por favor:
 
-### Making a Progressive Web App
+1. Fork el proyecto
+2. Crea una rama para tu feature (`git checkout -b feature/AmazingFeature`)
+3. Commit tus cambios (`git commit -m 'Add some AmazingFeature'`)
+4. Push a la rama (`git push origin feature/AmazingFeature`)
+5. Abre un Pull Request
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## 📄 Licencia
 
-### Advanced Configuration
+Este proyecto está bajo la Licencia MIT. Ver el archivo `LICENSE` para más detalles.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+## 👨‍💻 Autor
 
-### Deployment
+Desarrollado con ❤️ usando React y CSS3
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+---
 
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+⭐ ¡No olvides darle una estrella al repositorio si te gusta el proyecto!
